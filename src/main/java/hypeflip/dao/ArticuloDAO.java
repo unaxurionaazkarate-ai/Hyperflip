@@ -1,6 +1,6 @@
 package hypeflip.dao;
 
-import java.util.List;
+import java.List;
 
 import hypeflip.model.Articulo;
 
